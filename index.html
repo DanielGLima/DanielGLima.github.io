@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Lima · Desarrollador Full Stack</title>
+<meta name="description" content="Daniel Lima, desarrollador Full Stack en Guatemala. Java, Spring Boot, Vue, React, PHP y PostgreSQL. Disponible para trabajo remoto o presencial.">
+<style>
+:root{--bg:#101215;--panel:#16191e;--line:#24272d;--txt:#ecebe8;--mut:#9a9ea5;--dim:#6b6f76;--acc:#4c8dff;--ok:#46a758}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Segoe UI',Helvetica,Arial,sans-serif;line-height:1.6;
+background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:32px 32px}
+.mono{font-family:'JetBrains Mono',Consolas,Menlo,monospace}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:#101215e6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .logo{font-size:14px;color:var(--acc)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--mut)}
+nav ul a:hover{color:var(--txt)}
+.hero{padding:96px 0 72px;position:relative}
+.hero::before{content:"";position:absolute;right:-120px;top:0;width:560px;height:560px;background:radial-gradient(circle,#4c8dff1a,transparent 65%);pointer-events:none}
+.tag{font-size:13px;color:var(--acc);letter-spacing:2px}
+h1{font-size:clamp(44px,8vw,84px);line-height:1.02;letter-spacing:-2px;margin:14px 0 18px;font-weight:800}
+.role{font-size:clamp(18px,2.4vw,24px);color:var(--mut);max-width:640px}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:14px;color:var(--ok);border:1px solid #46a75855;background:#46a75812;padding:8px 14px;border-radius:999px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:p 2s infinite}
+@keyframes p{50%{opacity:.3}}
+.cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:8px;font-size:15px;font-weight:600;border:1px solid var(--line);transition:.2s}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.main:hover{background:#6aa0ff}
+.btn:not(.main):hover{border-color:var(--acc)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.label{font-size:13px;color:var(--acc);letter-spacing:2px;margin-bottom:10px}
+h2{font-size:34px;letter-spacing:-.5px;margin-bottom:28px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.about p{color:#c9c7c3;margin-bottom:16px;font-size:17px}
+.facts{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:22px;font-size:14px;align-self:start}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.facts div:last-child{border:0}
+.facts span:first-child{color:var(--dim)}
+.stack{border:1px solid var(--line);background:var(--panel);border-radius:12px;overflow:hidden}
+.row{display:grid;grid-template-columns:200px 1fr;padding:16px 24px;border-bottom:1px solid var(--line);gap:12px}
+.row:last-child{border:0}
+.row .k{color:var(--dim);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:3px 12px;border:1px solid var(--line);border-radius:6px;background:#1c2026}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:26px;display:flex;flex-direction:column;transition:.25s}
+.card:hover{border-color:var(--acc);transform:translateY(-3px)}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px;flex:1;margin-bottom:18px}
+.card .chips span{font-size:12px;padding:2px 9px;color:var(--acc);border-color:#4c8dff44;background:#4c8dff10}
+.card .links{margin-top:18px;display:flex;gap:18px;font-size:14px}
+.card .links a{color:var(--acc)}
+.card .links a:hover{text-decoration:underline}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.svc .card h3::before{content:attr(data-n);display:block;font-size:13px;color:var(--acc);margin-bottom:6px;font-family:'JetBrains Mono',Consolas,monospace}
+.contact{text-align:center;padding:96px 0}
+.contact h2{font-size:clamp(30px,5vw,48px)}
+.contact p{color:var(--mut);max-width:520px;margin:0 auto 32px;font-size:18px}
+.contact .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--dim);font-size:13px;text-align:center}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){.about{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:6px}nav ul{display:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#" class="logo mono">~/daniel-lima</a>
+  <ul><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#stack">Stack</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#freelance">Freelance</a></li><li><a href="#contacto">Contacto</a></li></ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="tag mono">DESARROLLADOR FULL STACK</div>
+  <h1>Daniel Lima</h1>
+  <p class="role">Construyo sistemas web que reemplazan el Excel y el papel: backend en Java y Spring Boot, frontend en Vue y React.</p>
+  <div class="status mono"><span class="dot"></span>Disponible · remoto o presencial</div>
+  <div class="cta">
+    <a class="btn main" href="#contacto">Contáctame</a>
+    <a class="btn" href="#proyectos">Ver proyectos</a>
+    <a class="btn" href="CV-Daniel-Lima.pdf">Descargar CV</a>
+  </div>
+</div></header>
+
+<section id="sobre-mi"><div class="wrap">
+  <div class="label mono">01 / SOBRE MÍ</div>
+  <h2>Quién soy</h2>
+  <div class="about reveal">
+    <div>
+      <p>Soy estudiante activo de Ingeniería en Sistemas en la Universidad Mariano Gálvez, en Guatemala, y busco una posicion como desarrollador.</p>
+      <p>Me gusta construir software que alguien use todos los días: sistemas de gestión, APIs y paneles administrativos donde importa que los datos estén bien guardados y que la interfaz no estorbe.</p>
+      <p>He trabajado proyectos completos de punta a punta: modelado de base de datos, API, autenticación, interfaz y despliegue con Docker.</p>
+    </div>
+    <div class="facts mono">
+      <div><span>ubicación</span><span>Guatemala</span></div>
+      <div><span>modalidad</span><span>remoto / presencial</span></div>
+      <div><span>estudios</span><span>Ing. en Sistemas</span></div>
+      <div><span>idiomas</span><span>Español · Inglés (B2)</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="stack"><div class="wrap">
+  <div class="label mono">02 / STACK</div>
+  <h2>Con qué trabajo</h2>
+  <div class="stack reveal">
+    <div class="row"><div class="k mono">backend</div><div class="chips"><span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Node.js</span><span>PHP</span></div></div>
+    <div class="row"><div class="k mono">frontend</div><div class="chips"><span>Vue</span><span>React</span><span>JavaScript</span><span>HTML / CSS</span></div></div>
+    <div class="row"><div class="k mono">datos</div><div class="chips"><span>PostgreSQL</span><span>MySQL</span></div></div>
+    <div class="row"><div class="k mono">infraestructura</div><div class="chips"><span>Docker</span><span>Azure</span><span>Heroku</span></div></div>
+    <div class="row"><div class="k mono">herramientas</div><div class="chips"><span>Git / GitHub</span><span>Postman</span></div></div>
+  </div>
+</div></section>
+
+<section id="proyectos"><div class="wrap">
+  <div class="label mono">03 / PROYECTOS</div>
+  <h2>Lo que he construido</h2>
+  <div class="grid">
+
+    <article class="card reveal">
+      <h3>MedNova</h3>
+      <p>Sistema de gestión médica para usuarios internos y externos: pacientes, citas y personal en un solo lugar.</p>
+      <div class="chips"><span>Spring Boot</span><span>React</span><span>Java</span></div>
+      <div class="links"><a href="https://github.com/DanielGLima/MedNova">Código →</a></div>
+    </article>
+
+    <article class="card reveal">
+      <h3>Patrón Electoral</h3>
+      <p>API REST con autenticación y control de acceso por roles usando Spring Security.</p>
+      <div class="chips"><span>Java</span><span>Spring Boot</span><span>Spring Security</span></div>
+      <div class="links"><a href="https://github.com/DanielGLima/REPO">Código →</a></div>
+    </article>
+
+    <article class="card reveal">
+      <h3>Pastelería</h3>
+      <p>Sistema de pedidos y productos para un negocio. Vue 3 sin paso de build, para correr en cualquier hosting económico.</p>
+      <div class="chips"><span>PHP</span><span>MySQL</span><span>Vue 3</span></div>
+      <div class="links"><a href="https://github.com/DanielGLima/CRUD_PASTELES">Código →</a></div>
+    </article>
+
+    <article class="card reveal">
+      <h3>Sistema de Quejas</h3>
+      <p>Registro y seguimiento de quejas de clientes para un restaurante. Proyecto en equipo, desde el análisis hasta la implementación.</p>
+      <div class="chips"><span>Java</span><span>Trabajo en equipo</span></div>
+      <div class="links"><a href="https://github.com/DanielGLima/Sistema-de-quejas-grupo2-analisisDeSistemas">Código →</a></div>
+    </article>
+
+    <article class="card reveal">
+      <h3>API de usuarios</h3>
+      <p>CRUD completo y contenerizado. Se levanta con un solo comando de Docker.</p>
+      <div class="chips"><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Docker</span></div>
+      <div class="links"><a href="https://github.com/DanielGLima/REPO">Código →</a></div>
+    </article>
+
+  </div>
+</div></section>
+
+<section id="freelance"><div class="wrap">
+  <div class="label mono">04 / FREELANCE</div>
+  <h2>También tomo proyectos externos</h2>
+  <div class="svc">
+    <div class="card reveal"><h3 data-n="01">Página para tu negocio</h3><p>Sitio claro y rápido que se ve bien en celular y que tus clientes encuentran.</p></div>
+    <div class="card reveal"><h3 data-n="02">Sistema a la medida</h3><p>Inventarios, pedidos, citas o reportes: lo que hoy llevas en Excel o en papel, en una aplicación web.</p></div>
+    <div class="card reveal"><h3 data-n="03">Mejoras y mantenimiento</h3><p>Corrección de errores, nuevas funciones o migración de un sistema que ya tienes.</p></div>
+  </div>
+</div></section>
+
+<section id="contacto" class="contact"><div class="wrap">
+  <div class="label mono">05 / CONTACTO</div>
+  <h2>Hablemos</h2>
+  <p>Estoy buscando mi próxima oportunidad como desarrollador, remota o presencial. Escríbeme y te respondo pronto.</p>
+  <div class="cta">
+    <a class="btn main" href="mailto:danielglima502@gmail.com">tucorreo@ejemplo.com</a>
+    <a class="btn" href="https://linkedin.com/in/danielgalima">LinkedIn</a>
+    <a class="btn" href="https://wa.me/50238062121">WhatsApp</a>
+    <a class="btn" href="https://github.com/DanielGLima">GitHub</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Daniel Lima · Guatemala</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
